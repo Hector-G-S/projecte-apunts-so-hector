@@ -1,5 +1,3 @@
-# Els meus apunts de Sistemes Operatius - Hector
-
 ## Descripció
 Aquest repositori conté l'esséncia dels sistemes Operatius de 1r ASIX
 
