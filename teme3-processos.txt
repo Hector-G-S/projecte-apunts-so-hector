@@ -1,0 +1,19 @@
+TEMA 3: PROCESSOS EN LINUX
+=================================
+
+CONCEPTES:
+- Un proces es un programa en execucio
+- Cada proces te un PID (Process ID) unic
+- Els processos poden estar en diferents estats
+
+COMANDES PRINCIPALS:
+- ps: vere processos actuals
+- top: monitor de processos en tems real
+- Kill: finalitzar un proces
+- Killall: finalitzar processos per nom
+
+ESTATS D'UN PROCES:
+- Running: en execucio
+- Sleeping: esperant
+- Stopped: aturat
+- Zombie: finalitzat pero no netejat
