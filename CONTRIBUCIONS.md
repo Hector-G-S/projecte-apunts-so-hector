@@ -1,10 +1,7 @@
 # Contribucions
-
 ## Alumne B - [Hector-mGS]
-
 ## Revisions realitzades 
 He revisat els apunts i he afegit:
-
 - Exemples practics a tema1-linux.txt
 - Mes detalls sobre permisos a tema3-processos.txt
 
