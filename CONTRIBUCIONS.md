@@ -1,4 +1,4 @@
-# Contribucions
+# Contribucion
 ## Alumne B - [Hector-mGS]
 ## Revisions realitzades 
 He revisat els apunts i he afegit:
